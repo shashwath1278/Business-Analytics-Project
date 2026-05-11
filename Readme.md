@@ -310,5 +310,3 @@ To reproduce results on a clean machine:
 5. Cite metrics from `artifacts/metrics.json` and include exported figures/tables from `artifacts/`.
 
 ---
-
-*End of report draft.*
